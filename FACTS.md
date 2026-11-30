@@ -26,7 +26,7 @@ on screen that is not listed here, if a real tester or lot ID appears, or if any
 
 | On screen | Scene | Kind | Source |
 |---|---|---|---|
-| `90+ min` a round | S01 S03 S05 S06 S10 | timed, before | deck 2, 5, 25 |
+| `90+ min` a round | S01 S03 S05 S10 | timed, before | deck 2, 5, 25 |
 | `20 min`, with `day round we timed · best case` | S01 S10 | timed, best case, day round (5 Nov) | deck 25 |
 | `3 MH on each shift`, `84 CSP testers in the system`, `14.7 lots withdrawn a day`, `07:00–19:00` | S01 S02 | station facts | deck 4 |
 | Lot flow: Die Bank → Withdraw lot → Tester → Check Map → QA check → Return lot | S02 | process | deck 4 |
@@ -42,11 +42,14 @@ on screen that is not listed here, if a real tester or lot ID appears, or if any
 | `This tester: 43 h of work left` · `more than 18 h, so it runs past 01:00` · `WAIT` | S05 | the “+6” rule applied to that tester | deck 6 |
 | Clock `00:00 …` beside the first tester = real film seconds; then `fast-forward` to `90+ min` · `timed: one round, by hand`; counter `Tester 1…84 of 84` | S05 | the clock shows film time, not a per-tester measurement; 90+ min is the timed round | deck 2, 5, 25 |
 | `25 / 5`, `6.7` inside the EWB shot; `LOT-R`, `LOT-N`, `TESTER-A…F` | S05 S09 | real reference shot, names replaced | brief §8.1 |
-| `≈ 97%` busy; `61%` = `46 of the 75 lots` on the “+6” list | S06 | observed day; scored on 6 days | deck 8, 20 |
+| The cross-check: `EWB` against `Statusphere`, `Camstar`, `IGS`, by eye, for `80+ testers, every round` | S06 | what MH do today; the waste the project leans | deck 6, 10, 20 |
+| `1,567 checks` · `88 lots · 2,055 wafers` · EWB hours left vs the real lot end (Statusphere) | S06 | the test of the hypothesis "the EWB can be trusted on its own"; spoken as "more than 1,500 times" | deck 13 |
+| `97% same answer · 1,524 of 1,567` · `43 different answer` · `1.03 median EWB ÷ real` (`1.00 = exact`) · the answer = does the lot end within 24 h | S06 | result of the test; 1,567 − 1,524 = 43 (35 listed late, 8 early) | deck 13, 59 |
 | `5.9 h + 7.9 h = 13.8 h`, `threshold = ?` | S07 | example from the prototype shot | brief §8.1 |
 | Flow: Paste the EWB → Add hours left → `≤ threshold?` → Withdraw the next lot / Wait → One list | S07 | the rule | deck 23 |
+| Table, six days 13–21 Oct, of the `75 lots` MH took: `18 h (+6)` MH's own rule `46` (61%) on the list, `29` missed, `25` extra · `19 h` `48` (64%), `27`, `21` · `21 h` `54` (72%), `21`, `28` · `23 h` `62` (83%), `13`, `33` · `24 h` `64` (85%), `11`, `34`, best balance · `27 h` `69` (92%), `6`, `41` | S08 table | scored in lots; extra = on the list but not taken that day, 6-day total (the deck gives it per day). Re-scored with the owner's own `rule.js` and answer keys on 30 Nov 2026: all six rows reproduce | deck 20, 22, 42; `ewb-history/HPW-check-log.md` |
 | `13 Oct · 75 lots · 6 days to 21 Oct` | S08 card 1 | data collected | deck 22 |
-| `15 Oct · 5 windows · 19 to 27 hours · 24 h` | S08 card 2 | window chosen | deck 22 |
+| `15 Oct · 5 windows · 19 to 27 hours · 24 h · 64 of 75 on the list` | S08 card 2 | window chosen | deck 22, 42 |
 | `19 Oct – 10 Nov · 82% · 157 of 192 · old rule 54%` | S08 card 3 | blind test, 24 h | deck 22 |
 | `11 Nov · Backtest again · on all the data up to that day: 17 days, 224 lots · 24.5 h` | S08 card 4 | backtest repeated on all the data collected by then | deck 22, 23 |
 | `11 – 19 Nov · 85% · 68 of 80 · old rule 56%` | S08 card 5, S10 | blind test on 7 new days | deck 22, 29, 30 |
@@ -57,11 +60,12 @@ on screen that is not listed here, if a real tester or lot ID appears, or if any
 | `140 min a day back`, `70 a round × 2 · night assumed` | S11 | estimate: night round taken as the day round | deck 25, 26 |
 | `÷ 62.9` · `= 2.2` · `× 5.8` · `≈ +13 more testers (estimate, from our model)` | S11 | model, whole Wafer Sort | deck 26 |
 | `≈ $7,200 a year, if the plant adds those testers (estimate)`, `Cost avoided, not a job cut` | S11 | cost avoided | deck 26, 27 |
-| Title, `Kittayod Watamathurot`, `Advisor: Poom Luangjarmekorn`, `IE Co-op Final Project 2026` | closing card | deck cover | deck 1 |
+| `Kittayod Watamathurot`, `Advisor: Poom Luangjarmekorn`, `IE Co-op Final Project 2026`; the project title and the two organisations as small credit lines | closing card | deck cover | deck 1 |
 
 ## Not shown, on purpose
 
-- Any count of stopped testers or lost output (no data). The "tester waits" card in S06 is tagged `illustration`.
+- Any count of stopped testers or lost output (no data). The old "Why it matters" scene (tester waits, ≈ 97% busy) was cut in cut 4.
+- The screens of Camstar and IGS (only their names appear). The Statusphere equipment ID field.
 - QA time (owner: irrelevant). The n8n headcount side project. Check Map automation.
 - MOVE, yellow status, CHANGE LOG, automatic withdrawal in EDS, live links to EWB / Statusphere / Camstar / IGS.
 - Real lot IDs, tester names, product names, staff names, the student ID.
@@ -82,3 +86,20 @@ on screen that is not listed here, if a real tester or lot ID appears, or if any
 4. S08: card 4 says "Backtest again", not "revise".
 5. S09: no terminal. Hours on the EWB + our rule = the list; then tick, write why, or note an extra lot.
 6. Length 299.75 s (not over 5 minutes). The owner will record his own voice over the music version.
+
+## Cut 4, 30 Nov 2026 (owner's four points)
+
+1. **English subtitles burned into the picture**, both versions: one line, bottom centre, white on a navy pill, 85 pieces.
+   They are the narration word for word, cut at hand-placed marks and timed to the pauses in each line's recording.
+   The build fails if a piece is over 62 letters, on screen under 1.3 s, faster than 20 letters a second, differs from
+   the script, or sits over anything (the overlay under the pill is measured every 0.1 s).
+2. **New S06 "Can the EWB stand alone?"** replaces "Why it matters": the cross-check is the waste, the hypothesis,
+   1,567 checks against the real lot end, 97% the same answer, so the project trusts the EWB.
+3. **S08** now shows that MH's own 18 h rule fails on EWB hours and scores the five windows **in lots**
+   (on the list / missed / extra), then the tests as before.
+4. **Shorter**: S07 is two lines, the closing card holds about 4.5 s. Length 298.9 s.
+
+Words changed from the approved plan, to stay under 5:00 at the normal voice speed: "157 of 192" is on the card and
+not spoken; the sentence "A longer window lists more lots, but adds extra ones" was dropped (the table shows it);
+S07's line "MH get one list, and still decide" was dropped (it is said in S11 and on the closing card); the subtitle
+speed limit is 20 letters a second (the narration itself runs at about 17).

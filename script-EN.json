@@ -211,175 +211,183 @@
   "id": "s06_1",
   "scene": "S06",
   "start": 150.73,
-  "end": 154.46,
-  "seconds": 3.73,
-  "text": "Why does it matter? A tester can only run if a lot is waiting."
+  "end": 157.65,
+  "seconds": 6.92,
+  "text": "The waste is the cross-check: MH compare the EWB with Statusphere, Camstar and IGS."
  },
  {
   "id": "s06_2",
   "scene": "S06",
-  "start": 155.47,
-  "end": 159.18,
-  "seconds": 3.71,
-  "text": "MH are already busy about 97 percent of the shift."
+  "start": 158.39,
+  "end": 163.2,
+  "seconds": 4.81,
+  "text": "Our hypothesis: the hours on the EWB can be trusted on their own."
  },
  {
   "id": "s06_3",
   "scene": "S06",
-  "start": 160.2,
-  "end": 168.28,
-  "seconds": 8.08,
-  "text": "And a rule in memory cannot be checked. Scored against the lots MH really took, “plus six” listed only 61 percent."
+  "start": 163.95,
+  "end": 169.5,
+  "seconds": 5.55,
+  "text": "So we checked it more than 1,500 times, against the real end of each lot in Statusphere."
+ },
+ {
+  "id": "s06_4",
+  "scene": "S06",
+  "start": 170.25,
+  "end": 174.79,
+  "seconds": 4.54,
+  "text": "97 percent gave the same answer. So we trust the EWB."
  },
  {
   "id": "s07_1",
   "scene": "S07",
-  "start": 169.81,
-  "end": 173.89,
-  "seconds": 4.07,
-  "text": "Our idea: let a script do the reading and the adding, with one written rule."
+  "start": 176.71,
+  "end": 182.17,
+  "seconds": 5.46,
+  "text": "Now a script adds the hours left on the running lot, plus the lots already waiting at the tester."
  },
  {
   "id": "s07_2",
   "scene": "S07",
-  "start": 175.39,
-  "end": 179.93,
-  "seconds": 4.55,
-  "text": "Add the hours left on the running lot, plus the lots already waiting at the tester."
- },
- {
-  "id": "s07_3",
-  "scene": "S07",
-  "start": 181.43,
-  "end": 184.68,
-  "seconds": 3.24,
+  "start": 183,
+  "end": 186.35,
+  "seconds": 3.36,
   "text": "If the total is under a threshold, withdraw the next lot."
- },
- {
-  "id": "s07_4",
-  "scene": "S07",
-  "start": 186.18,
-  "end": 188.45,
-  "seconds": 2.28,
-  "text": "MH get one list, and still decide."
  },
  {
   "id": "s08_1",
   "scene": "S08",
-  "start": 190.25,
-  "end": 195.9,
-  "seconds": 5.65,
-  "text": "Which threshold? Every morning we saved the EWB, and the lots MH really took."
+  "start": 188.76,
+  "end": 195.67,
+  "seconds": 6.91,
+  "text": "Which threshold? Over six days we saved the EWB, and the 75 lots MH really took."
  },
  {
   "id": "s08_2",
   "scene": "S08",
-  "start": 196.75,
-  "end": 199.68,
-  "seconds": 2.93,
-  "text": "We tried five windows and picked 24 hours."
+  "start": 196.42,
+  "end": 201.96,
+  "seconds": 5.53,
+  "text": "MH's own rule, 18 hours, listed only 46 of them and missed 29."
  },
  {
   "id": "s08_3",
   "scene": "S08",
-  "start": 200.53,
-  "end": 211.63,
-  "seconds": 11.1,
-  "text": "Then we tested it blind: the list was saved each morning and never shown to MH. It caught 82 percent of the lots MH took, against 54 for the old rule."
+  "start": 202.71,
+  "end": 206.31,
+  "seconds": 3.6,
+  "text": "So we tried five windows, from 19 to 27 hours."
  },
  {
   "id": "s08_4",
   "scene": "S08",
-  "start": 212.48,
-  "end": 219.03,
-  "seconds": 6.55,
-  "text": "Later we ran the backtest once more, on all the data up to that day. It gave 24 and a half hours."
+  "start": 207.07,
+  "end": 213.26,
+  "seconds": 6.19,
+  "text": "24 hours was the best balance: 64 on the list, 11 missed, 34 extra."
  },
  {
   "id": "s08_5",
   "scene": "S08",
-  "start": 219.88,
-  "end": 224.21,
-  "seconds": 4.33,
-  "text": "Tested blind again on seven new days, it held: 85 percent."
+  "start": 214.91,
+  "end": 220.5,
+  "seconds": 5.59,
+  "text": "Then a blind test, never shown to MH: the list had 82 percent of the lots they took."
+ },
+ {
+  "id": "s08_6",
+  "scene": "S08",
+  "start": 221.26,
+  "end": 227.81,
+  "seconds": 6.55,
+  "text": "Later we ran the backtest once more, on all the data up to that day. It gave 24 and a half hours."
+ },
+ {
+  "id": "s08_7",
+  "scene": "S08",
+  "start": 228.56,
+  "end": 232.87,
+  "seconds": 4.3,
+  "text": "Blind again on seven new days, it held: 68 of 80 lots."
  },
  {
   "id": "s09_1",
   "scene": "S09",
-  "start": 225.73,
-  "end": 234.66,
-  "seconds": 8.93,
-  "text": "This is the real thing. We take the hours on the EWB, apply our rule, and get the list: every lot to withdraw, most urgent first."
+  "start": 234.41,
+  "end": 241.75,
+  "seconds": 7.34,
+  "text": "We take the hours on the EWB, apply our rule, and get the list: every lot to withdraw, most urgent first."
  },
  {
   "id": "s09_2",
   "scene": "S09",
-  "start": 235.45,
-  "end": 237.4,
+  "start": 242.24,
+  "end": 244.19,
   "seconds": 1.95,
   "text": "MH tick each lot they withdraw."
  },
  {
   "id": "s09_3",
   "scene": "S09",
-  "start": 238.19,
-  "end": 243.67,
+  "start": 244.68,
+  "end": 250.16,
   "seconds": 5.48,
   "text": "If they don't, they write why. And if they take a lot that is not on the list, they write why too."
  },
  {
   "id": "s09_4",
   "scene": "S09",
-  "start": 244.47,
-  "end": 251.27,
+  "start": 250.65,
+  "end": 257.45,
   "seconds": 6.81,
   "text": "This green and red board is a prototype: the same list, inside the EWB that MH already know."
  },
  {
   "id": "s10_1",
   "scene": "S10",
-  "start": 252.85,
-  "end": 259.7,
+  "start": 258.82,
+  "end": 265.67,
   "seconds": 6.85,
   "text": "The results. The decision round went from more than 90 minutes to 20, the best case in the day round we timed."
  },
  {
   "id": "s10_2",
   "scene": "S10",
-  "start": 261.2,
-  "end": 268.39,
+  "start": 266.36,
+  "end": 273.55,
   "seconds": 7.19,
   "text": "On seven new days, 85 percent of the lots MH took were on the list, against 56 for the old rule."
  },
  {
   "id": "s10_3",
   "scene": "S10",
-  "start": 269.89,
-  "end": 272.28,
+  "start": 274.24,
+  "end": 276.63,
   "seconds": 2.39,
   "text": "The target is 90, so we keep tracking."
  },
  {
   "id": "s11_1",
   "scene": "S11",
-  "start": 274.2,
-  "end": 277.04,
+  "start": 278.01,
+  "end": 280.86,
   "seconds": 2.84,
   "text": "That gives back about 140 minutes a day."
  },
  {
   "id": "s11_2",
   "scene": "S11",
-  "start": 277.39,
-  "end": 283.57,
+  "start": 281.49,
+  "end": 287.67,
   "seconds": 6.18,
   "text": "By our model, the same team could serve about 13 more testers: cost avoided, not a job cut."
  },
  {
   "id": "s11_3",
   "scene": "S11",
-  "start": 283.91,
-  "end": 289.25,
+  "start": 288.31,
+  "end": 293.64,
   "seconds": 5.33,
   "text": "And the rule is now written down. Anyone gets the same list, and MH still decide."
  }

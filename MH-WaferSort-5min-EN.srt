@@ -1,191 +1,339 @@
 1
-00:00:01,234 --> 00:00:07,301
-Every morning at Analog Devices Thailand, one question must be answered before work can go on.
+00:00:01,174 --> 00:00:03,884
+Every morning at Analog Devices Thailand,
 
 2
-00:00:07,982 --> 00:00:10,522
-Which tester should get its next lot of wafers?
+00:00:03,964 --> 00:00:07,501
+one question must be answered before work can go on.
 
 3
-00:00:11,203 --> 00:00:14,018
-Answering it used to take more than 90 minutes.
+00:00:07,922 --> 00:00:10,722
+Which tester should get its next lot of wafers?
 
 4
-00:00:14,699 --> 00:00:18,014
-This project brought the round we timed down to 20.
+00:00:11,143 --> 00:00:14,218
+Answering it used to take more than 90 minutes.
 
 5
-00:00:19,307 --> 00:00:22,850
-Wafer Sort tests every die on a wafer, before assembly.
+00:00:14,639 --> 00:00:18,214
+This project brought the round we timed down to 20.
 
 6
-00:00:23,125 --> 00:00:25,531
-Wafers travel in sets called lots.
+00:00:19,247 --> 00:00:22,985
+Wafer Sort tests every die on a wafer, before assembly.
 
 7
-00:00:25,806 --> 00:00:30,577
-Every lot is moved, prepared and checked by a Material Handler, or MH.
+00:00:23,065 --> 00:00:25,666
+Wafers travel in sets called lots.
 
 8
-00:00:30,852 --> 00:00:36,122
-At the CSP station, three MH on each shift look after 84 testers.
+00:00:25,746 --> 00:00:28,171
+Every lot is moved, prepared and checked
 
 9
-00:00:37,397 --> 00:00:41,218
-First, MH decide which lots to withdraw from the Die Bank.
+00:00:28,251 --> 00:00:30,712
+by a Material Handler, or MH.
 
 10
-00:00:42,114 --> 00:00:49,346
-Then they push a cart from the MH station to the pass box, and collect six to eight lots: FOUPs and canisters.
+00:00:30,792 --> 00:00:33,497
+At the CSP station, three MH on each shift
 
 11
-00:00:50,243 --> 00:00:55,860
-At the desk they check each lot, print the setup sheet and make the ink map: about 14 minutes.
+00:00:33,577 --> 00:00:36,322
+look after 84 testers.
 
 12
-00:00:56,757 --> 00:01:02,560
-The Ricmar moves the wafers from a canister into a black FOUP: about 6 minutes of MH work.
+00:00:37,337 --> 00:00:41,418
+First, MH decide which lots to withdraw from the Die Bank.
 
 13
-00:01:03,456 --> 00:01:09,609
-An operator takes the lot to the tester. Testing takes minutes or days, with no MH work.
+00:00:42,054 --> 00:00:45,459
+Then they push a cart from the MH station to the pass box,
 
 14
-00:01:10,505 --> 00:01:15,588
-After each test step, MH check the map: usually twice, 14 minutes each.
+00:00:45,539 --> 00:00:49,546
+and collect six to eight lots: FOUPs and canisters.
 
 15
-00:01:16,484 --> 00:01:21,763
-Then QA, and back to the Die Bank. About an hour of MH work for every lot.
+00:00:50,183 --> 00:00:52,973
+At the desk they check each lot, print the setup sheet
 
 16
-00:01:23,351 --> 00:01:26,765
-Where does a shift go? We logged the three MH on the floor.
+00:00:53,053 --> 00:00:56,061
+and make the ink map: about 14 minutes.
 
 17
-00:01:27,700 --> 00:01:33,375
-Check Map alone is about half of their work, but fixing it means changing several systems.
+00:00:56,697 --> 00:01:00,102
+The Ricmar moves the wafers from a canister into a black FOUP:
 
 18
-00:01:34,311 --> 00:01:43,437
-The withdrawal decision is only 7 percent. But it is reading and adding by hand, and it decides whether a tester gets its next lot on time.
+00:01:00,182 --> 00:01:02,760
+about 6 minutes of MH work.
 
 19
-00:01:44,372 --> 00:01:45,946
-So we fixed that first.
+00:01:03,396 --> 00:01:05,671
+An operator takes the lot to the tester.
 
 20
-00:01:47,386 --> 00:01:51,122
-This is how the decision is made today, one tester at a time.
+00:01:05,751 --> 00:01:09,809
+Testing takes minutes or days, with no MH work.
 
 21
-00:01:51,934 --> 00:01:55,077
-Open the EWB board and find the tester.
+00:01:10,445 --> 00:01:13,105
+After each test step, MH check the map:
 
 22
-00:01:55,888 --> 00:02:00,353
-Read its lot: 25 wafers left, and 43 hours of work.
+00:01:13,185 --> 00:01:15,787
+usually twice, 14 minutes each.
 
 23
-00:02:01,164 --> 00:02:06,431
-Then open Statusphere, the tester's own log: is the real time close to the plan?
+00:01:16,424 --> 00:01:18,719
+Then QA, and back to the Die Bank.
 
 24
-00:02:07,243 --> 00:02:17,730
-Then judge, by a rule kept in memory. MH call it “plus six”: bring the next lot if the tester runs out before 1 a.m., 18 hours from the start of the shift.
+00:01:18,799 --> 00:01:21,963
+About an hour of MH work for every lot.
 
 25
-00:02:18,542 --> 00:02:23,051
-This tester has more than 18 hours of work left, so its next lot waits.
+00:01:23,291 --> 00:01:26,965
+Where does a shift go? We logged the three MH on the floor.
 
 26
-00:02:23,862 --> 00:02:28,308
-Now do that for more than 80 testers: more than 90 minutes, every round.
+00:01:27,640 --> 00:01:30,345
+Check Map alone is about half of their work,
 
 27
-00:02:30,731 --> 00:02:34,611
-Why does it matter? A tester can only run if a lot is waiting.
+00:01:30,425 --> 00:01:33,575
+but fixing it means changing several systems.
 
 28
-00:02:35,475 --> 00:02:39,334
-MH are already busy about 97 percent of the shift.
+00:01:34,251 --> 00:01:37,101
+The withdrawal decision is only 7 percent.
 
 29
-00:02:40,197 --> 00:02:48,427
-And a rule in memory cannot be checked. Scored against the lots MH really took, “plus six” listed only 61 percent.
+00:01:37,181 --> 00:01:39,816
+But it is reading and adding by hand,
 
 30
-00:02:49,811 --> 00:02:54,036
-Our idea: let a script do the reading and the adding, with one written rule.
+00:01:39,896 --> 00:01:43,637
+and it decides whether a tester gets its next lot on time.
 
 31
-00:02:55,386 --> 00:03:00,083
-Add the hours left on the running lot, plus the lots already waiting at the tester.
+00:01:44,312 --> 00:01:46,146
+So we fixed that first.
 
 32
-00:03:01,433 --> 00:03:04,825
-If the total is under a threshold, withdraw the next lot.
+00:01:47,326 --> 00:01:51,323
+This is how the decision is made today, one tester at a time.
 
 33
-00:03:06,175 --> 00:03:08,604
-MH get one list, and still decide.
+00:01:51,874 --> 00:01:55,277
+Open the EWB board and find the tester.
 
 34
-00:03:10,247 --> 00:03:16,047
-Which threshold? Every morning we saved the EWB, and the lots MH really took.
+00:01:55,828 --> 00:02:00,553
+Read its lot: 25 wafers left, and 43 hours of work.
 
 35
-00:03:16,749 --> 00:03:19,829
-We tried five windows and picked 24 hours.
+00:02:01,104 --> 00:02:04,089
+Then open Statusphere, the tester's own log:
 
 36
-00:03:20,531 --> 00:03:31,779
-Then we tested it blind: the list was saved each morning and never shown to MH. It caught 82 percent of the lots MH took, against 54 for the old rule.
+00:02:04,169 --> 00:02:06,631
+is the real time close to the plan?
 
 37
-00:03:32,481 --> 00:03:39,180
-Later we ran the backtest once more, on all the data up to that day. It gave 24 and a half hours.
+00:02:07,183 --> 00:02:10,998
+Then judge, by a rule kept in memory. MH call it “plus six”:
 
 38
-00:03:39,882 --> 00:03:44,361
-Tested blind again on seven new days, it held: 85 percent.
+00:02:11,078 --> 00:02:14,138
+bring the next lot if the tester runs out before 1 a.m.,
 
 39
-00:03:45,731 --> 00:03:54,810
-This is the real thing. We take the hours on the EWB, apply our rule, and get the list: every lot to withdraw, most urgent first.
+00:02:14,218 --> 00:02:17,930
+18 hours from the start of the shift.
 
 40
-00:03:55,451 --> 00:03:57,549
-MH tick each lot they withdraw.
+00:02:18,482 --> 00:02:21,367
+This tester has more than 18 hours of work left,
 
 41
-00:03:58,190 --> 00:04:03,823
-If they don't, they write why. And if they take a lot that is not on the list, they write why too.
+00:02:21,447 --> 00:02:23,251
+so its next lot waits.
 
 42
-00:04:04,465 --> 00:04:11,424
-This green and red board is a prototype: the same list, inside the EWB that MH already know.
+00:02:23,802 --> 00:02:26,077
+Now do that for more than 80 testers:
 
 43
-00:04:12,854 --> 00:04:19,852
-The results. The decision round went from more than 90 minutes to 20, the best case in the day round we timed.
+00:02:26,157 --> 00:02:28,508
+more than 90 minutes, every round.
 
 44
-00:04:21,202 --> 00:04:28,541
-On seven new days, 85 percent of the lots MH took were on the list, against 56 for the old rule.
+00:02:30,669 --> 00:02:33,034
+The waste is the cross-check:
 
 45
-00:04:29,891 --> 00:04:32,434
-The target is 90, so we keep tracking.
+00:02:33,114 --> 00:02:37,995
+MH compare the EWB with Statusphere, Camstar and IGS.
 
 46
-00:04:34,201 --> 00:04:37,194
-That gives back about 140 minutes a day.
+00:02:38,333 --> 00:02:40,738
+Our hypothesis: the hours on the EWB
 
 47
-00:04:37,388 --> 00:04:43,717
-By our model, the same team could serve about 13 more testers: cost avoided, not a job cut.
+00:02:40,818 --> 00:02:43,554
+can be trusted on their own.
 
 48
-00:04:43,911 --> 00:04:49,396
-And the rule is now written down. Anyone gets the same list, and MH still decide.
+00:02:43,892 --> 00:02:46,407
+So we checked it more than 1,500 times,
+
+49
+00:02:46,487 --> 00:02:49,849
+against the real end of each lot in Statusphere.
+
+50
+00:02:50,187 --> 00:02:53,487
+97 percent gave the same answer.
+
+51
+00:02:53,567 --> 00:02:55,135
+So we trust the EWB.
+
+52
+00:02:56,651 --> 00:02:59,741
+Now a script adds the hours left on the running lot,
+
+53
+00:02:59,821 --> 00:03:02,518
+plus the lots already waiting at the tester.
+
+54
+00:03:02,938 --> 00:03:06,704
+If the total is under a threshold, withdraw the next lot.
+
+55
+00:03:08,698 --> 00:03:12,823
+Which threshold? Over six days we saved the EWB,
+
+56
+00:03:12,903 --> 00:03:16,017
+and the 75 lots MH really took.
+
+57
+00:03:16,364 --> 00:03:18,879
+MH's own rule, 18 hours,
+
+58
+00:03:18,959 --> 00:03:22,306
+listed only 46 of them and missed 29.
+
+59
+00:03:22,653 --> 00:03:26,666
+So we tried five windows, from 19 to 27 hours.
+
+60
+00:03:27,012 --> 00:03:29,262
+24 hours was the best balance:
+
+61
+00:03:29,342 --> 00:03:33,607
+64 on the list, 11 missed, 34 extra.
+
+62
+00:03:34,853 --> 00:03:37,043
+Then a blind test, never shown to MH:
+
+63
+00:03:37,123 --> 00:03:40,851
+the list had 82 percent of the lots they took.
+
+64
+00:03:41,198 --> 00:03:43,448
+Later we ran the backtest once more,
+
+65
+00:03:43,528 --> 00:03:45,428
+on all the data up to that day.
+
+66
+00:03:45,508 --> 00:03:48,157
+It gave 24 and a half hours.
+
+67
+00:03:48,503 --> 00:03:53,217
+Blind again on seven new days, it held: 68 of 80 lots.
+
+68
+00:03:54,351 --> 00:03:57,781
+We take the hours on the EWB, apply our rule,
+
+69
+00:03:57,861 --> 00:04:02,102
+and get the list: every lot to withdraw, most urgent first.
+
+70
+00:04:02,182 --> 00:04:04,536
+MH tick each lot they withdraw.
+
+71
+00:04:04,616 --> 00:04:06,341
+If they don't, they write why.
+
+72
+00:04:06,421 --> 00:04:08,861
+And if they take a lot that is not on the list,
+
+73
+00:04:08,941 --> 00:04:10,506
+they write why too.
+
+74
+00:04:10,586 --> 00:04:13,116
+This green and red board is a prototype:
+
+75
+00:04:13,196 --> 00:04:17,806
+the same list, inside the EWB that MH already know.
+
+76
+00:04:18,757 --> 00:04:23,172
+The results. The decision round went from more than 90 minutes
+
+77
+00:04:23,252 --> 00:04:26,015
+to 20, the best case in the day round we timed.
+
+78
+00:04:26,298 --> 00:04:30,273
+On seven new days, 85 percent of the lots MH took
+
+79
+00:04:30,353 --> 00:04:33,897
+were on the list, against 56 for the old rule.
+
+80
+00:04:34,180 --> 00:04:36,984
+The target is 90, so we keep tracking.
+
+81
+00:04:37,954 --> 00:04:41,207
+That gives back about 140 minutes a day.
+
+82
+00:04:41,433 --> 00:04:45,178
+By our model, the same team could serve about 13 more testers:
+
+83
+00:04:45,258 --> 00:04:48,022
+cost avoided, not a job cut.
+
+84
+00:04:48,249 --> 00:04:50,124
+And the rule is now written down.
+
+85
+00:04:50,204 --> 00:04:53,994
+Anyone gets the same list, and MH still decide.

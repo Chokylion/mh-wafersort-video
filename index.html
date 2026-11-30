@@ -36,7 +36,7 @@ p.s a{color:var(--mute)}
 </style></head><body><main>
 <div class="k">Senior project film · IE Co-op Final Project 2026</div>
 <h1>One Day of MH in Wafer Sort</h1>
-<p class="lead">Every morning, Material Handlers must answer one question for more than 80 testers: which tester should get its next lot of wafers? This film shows how the answer went from a rule in memory to one written rule and one list.</p>
+<p class="lead">Every morning, Material Handlers must answer one question for more than 80 testers: which tester should get its next lot of wafers? This film shows how the answer went from a rule in memory to one written rule and one list. English subtitles are in the picture.</p>
 
 <div class="seg" role="tablist" aria-label="Sound">
   <button class="on" data-src="film-voice.mp4">With narration</button>
@@ -44,7 +44,6 @@ p.s a{color:var(--mute)}
 </div>
 <video id="v" controls preload="metadata" poster="poster.jpg" playsinline>
   <source src="film-voice.mp4" type="video/mp4">
-  <track kind="subtitles" srclang="en" label="English" src="MH-WaferSort-5min-EN.vtt">
 </video>
 <div class="ch" id="ch"></div>
 
@@ -58,6 +57,7 @@ p.s a{color:var(--mute)}
 <h2>What the project did</h2>
 <div class="stats">
   <div class="stat"><b>90+ → 20 min</b><span>the decision round we timed (day round, best case)</span></div>
+  <div class="stat"><b>1,567 checks</b><span>of the EWB hours against the real lot end: 97% gave the same answer, so the cross-check can be cut</span></div>
   <div class="stat"><b>85%</b><span>of the lots MH really took were on the list, on seven new days (old rule: 56%)</span></div>
   <div class="stat"><b>IF hours left ≤ 24.5 h</b><span>withdraw the next lot. One written rule; MH still decide</span></div>
 </div>
@@ -65,7 +65,7 @@ p.s a{color:var(--mute)}
 </main>
 <script>
 const v = document.getElementById('v');
-const CH = [[0,'The question'],[18.6,'Where MH sits'],[36.6,'One lot through MH'],[82.6,'Where a shift goes'],[106.6,'How MH decide today'],[150,'Why it matters'],[169,'One number, one IF'],[189.5,'Finding the number'],[225,'The product'],[252,'What we measured'],[273.5,'Same team, more time']];
+const CH = [[0,'The question'],[18.6,'Where MH sits'],[36.6,'One lot through MH'],[82.6,'Where a shift goes'],[106.6,'How MH decide today'],[150,'Can the EWB stand alone?'],[176,'One number, one IF'],[188,'Finding the number'],[233.7,'The product'],[258.1,'What we measured'],[277.3,'Same team, more time']];
 const mmss = (t) => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
 const box = document.getElementById('ch');
 const btns = CH.map(([t, name]) => { const b = document.createElement('button'); b.innerHTML = '<b>' + mmss(t) + '</b>' + name; b.onclick = () => { v.currentTime = t + 0.05; v.play(); }; box.appendChild(b); return b; });
