@@ -1,8 +1,18 @@
 # CHANGELOG
 
+## Cut 5b (30 Nov 2026): cut 5 is live, with one more scene
+
+**Status:** the film in this repo (`film-*.mp4`, README, player page, release `v5`) is now **cut 5b**, 4 min 49.5 s.
+
+| # | Change | Why |
+|---|---|---|
+| E1 | New scene at 2:30, **"Why MH withdraw a day ahead"** (deck slide 6): making the list takes 90+ min a round, so MH do it once and take a day's lots; a lot takes about 1.3–2 h (estimate) to leave the Die Bank, so MH ask early. The project takes on the first. | Says from the start why MH withdraw so far ahead |
+| E2 | The ending no longer names the Die Bank. Point 3 and the last line: **"Next: check the WIP every round, and shorten the 24-hour window, step by step"** (a plan). This replaces D6 below. | The Die Bank is a reason, not a bottleneck to stress |
+| E3 | Timecodes after 2:30 move 23 s later than in the cut-5 list below: Can the EWB stand alone? 2:53 · One button 3:19 · What we measured 3:52 · Same team 4:23 · end 4:49 | The new scene |
+
 ## Cut 5 (30 Nov 2026): one button, a 24 h list
 
-**Status:** script and storyboard are final. The film in this repo (`film-*.mp4`, README, player) is still **cut 4**. The owner edits the video himself from this list.
+**Status:** done; see cut 5b above for what was added on top of this list.
 
 ### Decisions
 

@@ -171,169 +171,157 @@ Now do that for more than 80 testers:
 more than 90 minutes, every round.
 
 44
-00:02:30,669 --> 00:02:33,034
-The waste is the cross-check:
+00:02:30,684 --> 00:02:34,264
+Why do MH withdraw a whole day ahead? Two reasons.
 
 45
-00:02:33,114 --> 00:02:37,995
-MH compare the EWB with Statusphere, Camstar and IGS.
+00:02:34,839 --> 00:02:37,574
+Making the list takes more than 90 minutes,
 
 46
-00:02:38,333 --> 00:02:40,738
-Our hypothesis: the hours on the EWB
+00:02:37,654 --> 00:02:41,248
+so MH do it once, and take a day's lots in one round.
 
 47
-00:02:40,818 --> 00:02:43,554
-can be trusted on their own.
+00:02:41,822 --> 00:02:46,087
+And a lot takes about 1.3 to 2 hours to leave the Die Bank,
 
 48
-00:02:43,892 --> 00:02:46,407
-So we checked it more than 1,500 times,
+00:02:46,167 --> 00:02:47,770
+so MH ask early.
 
 49
-00:02:46,487 --> 00:02:49,849
-against the real end of each lot in Statusphere.
+00:02:48,345 --> 00:02:51,673
+This project takes on the first one: making the list.
 
 50
-00:02:50,187 --> 00:02:53,487
-97 percent gave the same answer.
+00:02:53,669 --> 00:02:56,034
+The waste is the cross-check:
 
 51
-00:02:53,567 --> 00:02:55,135
-So we trust the EWB.
+00:02:56,114 --> 00:03:00,995
+MH compare the EWB with Statusphere, Camstar and IGS.
 
 52
-00:02:56,651 --> 00:02:59,741
-Now a script adds the hours left on the running lot,
+00:03:01,333 --> 00:03:03,738
+Our hypothesis: the hours on the EWB
 
 53
-00:02:59,821 --> 00:03:02,518
-plus the lots already waiting at the tester.
+00:03:03,818 --> 00:03:06,554
+can be trusted on their own.
 
 54
-00:03:02,938 --> 00:03:06,704
-If the total is under a threshold, withdraw the next lot.
+00:03:06,892 --> 00:03:09,407
+So we checked it more than 1,500 times,
 
 55
-00:03:08,698 --> 00:03:12,823
-Which threshold? Over six days we saved the EWB,
+00:03:09,487 --> 00:03:12,849
+against the real end of each lot in Statusphere.
 
 56
-00:03:12,903 --> 00:03:16,017
-and the 75 lots MH really took.
+00:03:13,187 --> 00:03:16,487
+97 percent gave the same answer.
 
 57
-00:03:16,364 --> 00:03:18,879
-MH's own rule, 18 hours,
+00:03:16,567 --> 00:03:18,135
+So we trust the EWB.
 
 58
-00:03:18,959 --> 00:03:22,306
-listed only 46 of them and missed 29.
+00:03:19,694 --> 00:03:22,504
+Now a script adds the hours for every tester:
 
 59
-00:03:22,653 --> 00:03:26,666
-So we tried five windows, from 19 to 27 hours.
+00:03:22,584 --> 00:03:25,694
+the running lot, plus the lots already waiting.
 
 60
-00:03:27,012 --> 00:03:29,262
-24 hours was the best balance:
+00:03:26,408 --> 00:03:27,963
+MH press one button,
 
 61
-00:03:29,342 --> 00:03:33,607
-64 on the list, 11 missed, 34 extra.
+00:03:28,043 --> 00:03:32,753
+and get a 24-hour list from 7 a.m., in four bands.
 
 62
-00:03:34,853 --> 00:03:37,043
-Then a blind test, never shown to MH:
+00:03:33,467 --> 00:03:36,657
+7 a.m. to 1 p.m. is a must: withdraw now.
 
 63
-00:03:37,123 --> 00:03:40,851
-the list had 82 percent of the lots they took.
+00:03:36,737 --> 00:03:38,972
+The other three bands are optional:
 
 64
-00:03:41,198 --> 00:03:43,448
-Later we ran the backtest once more,
+00:03:39,052 --> 00:03:42,641
+MH can withdraw early when they have time.
 
 65
-00:03:43,528 --> 00:03:45,428
-on all the data up to that day.
+00:03:43,955 --> 00:03:46,030
+On the board, only what matters now:
 
 66
-00:03:45,508 --> 00:03:48,157
-It gave 24 and a half hours.
+00:03:46,110 --> 00:03:48,560
+green is running, red is withdraw now,
 
 67
-00:03:48,503 --> 00:03:53,217
-Blind again on seven new days, it held: 68 of 80 lots.
+00:03:48,640 --> 00:03:51,435
+grey has no number, so MH check it.
 
 68
-00:03:54,351 --> 00:03:57,781
-We take the hours on the EWB, apply our rule,
-
-69
-00:03:57,861 --> 00:04:02,102
-and get the list: every lot to withdraw, most urgent first.
-
-70
-00:04:02,182 --> 00:04:04,536
-MH tick each lot they withdraw.
-
-71
-00:04:04,616 --> 00:04:06,341
-If they don't, they write why.
-
-72
-00:04:06,421 --> 00:04:08,861
-And if they take a lot that is not on the list,
-
-73
-00:04:08,941 --> 00:04:10,506
-they write why too.
-
-74
-00:04:10,586 --> 00:04:13,116
-This green and red board is a prototype:
-
-75
-00:04:13,196 --> 00:04:17,806
-the same list, inside the EWB that MH already know.
-
-76
-00:04:18,757 --> 00:04:23,172
+00:03:53,179 --> 00:03:57,594
 The results. The decision round went from more than 90 minutes
 
-77
-00:04:23,252 --> 00:04:26,015
+69
+00:03:57,674 --> 00:04:00,437
 to 20, the best case in the day round we timed.
 
-78
-00:04:26,298 --> 00:04:30,273
-On seven new days, 85 percent of the lots MH took
+70
+00:04:00,931 --> 00:04:04,016
+Then we scored the list against what MH really withdrew,
 
-79
-00:04:30,353 --> 00:04:33,897
-were on the list, against 56 for the old rule.
+71
+00:04:04,096 --> 00:04:07,055
+over 26 days, band by band.
 
-80
-00:04:34,180 --> 00:04:36,984
-The target is 90, so we keep tracking.
+72
+00:04:07,549 --> 00:04:11,289
+1 to 7 p.m. was the best, at 86 percent.
 
-81
-00:04:37,954 --> 00:04:41,207
+73
+00:04:11,369 --> 00:04:14,094
+7 a.m. to 1 p.m. is small:
+
+74
+00:04:14,174 --> 00:04:17,939
+the night shift takes the urgent lots first.
+
+75
+00:04:18,433 --> 00:04:22,594
+And every lot that ran out before 1 a.m. was on the list.
+
+76
+00:04:23,656 --> 00:04:26,909
 That gives back about 140 minutes a day.
 
-82
-00:04:41,433 --> 00:04:45,178
+77
+00:04:27,063 --> 00:04:30,808
 By our model, the same team could serve about 13 more testers:
 
-83
-00:04:45,258 --> 00:04:48,022
+78
+00:04:30,888 --> 00:04:33,652
 cost avoided, not a job cut.
 
-84
-00:04:48,249 --> 00:04:50,124
-And the rule is now written down.
+79
+00:04:33,807 --> 00:04:35,892
+One button, the same list for anyone,
 
-85
-00:04:50,204 --> 00:04:53,994
-Anyone gets the same list, and MH still decide.
+80
+00:04:35,972 --> 00:04:37,977
+and MH still decide.
+
+81
+00:04:38,131 --> 00:04:40,846
+Next: check the WIP every round,
+
+82
+00:04:40,926 --> 00:04:44,585
+and shorten the 24-hour window, step by step.

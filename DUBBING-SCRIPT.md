@@ -1,6 +1,6 @@
 # Dubbing script (English)
 
-Film length 298.90 s. Record over `MH-WaferSort-5min-EN-music.mp4` (music and sound effects only).
+Film length 289.50 s. Record over `MH-WaferSort-5min-EN-music.mp4` (music and sound effects only).
 Each line should start at "Start" and be finished by "End"; the picture is timed to these moments.
 The "seconds" column is how long the placeholder voice takes, so you know how fast to read.
 
@@ -55,55 +55,47 @@ The "seconds" column is how long the placeholder voice takes, so you know how fa
 | 2:18.5 | 2:22.9 | 4.4 | This tester has more than 18 hours of work left, so its next lot waits. |
 | 2:23.9 | 2:28.2 | 4.3 | Now do that for more than 80 testers: more than 90 minutes, every round. |
 
-## S06 · Can the EWB stand alone? (2:30.0 – 2:56.0)
+## S05B · Why MH withdraw a day ahead (2:30.0 – 2:53.0)
 
 | Start | End | Seconds | Line |
 |---|---|---|---|
-| 2:30.7 | 2:37.7 | 6.9 | The waste is the cross-check: MH compare the EWB with Statusphere, Camstar and IGS. |
-| 2:38.4 | 2:43.2 | 4.8 | Our hypothesis: the hours on the EWB can be trusted on their own. |
-| 2:43.9 | 2:49.5 | 5.5 | So we checked it more than 1,500 times, against the real end of each lot in Statusphere. |
-| 2:50.3 | 2:54.8 | 4.5 | 97 percent gave the same answer. So we trust the EWB. |
+| 2:30.7 | 2:33.9 | 3.2 | Why do MH withdraw a whole day ahead? Two reasons. |
+| 2:34.9 | 2:40.9 | 6.0 | Making the list takes more than 90 minutes, so MH do it once, and take a day's lots in one round. |
+| 2:41.9 | 2:47.4 | 5.5 | And a lot takes about 1.3 to 2 hours to leave the Die Bank, so MH ask early. |
+| 2:48.4 | 2:51.3 | 2.9 | This project takes on the first one: making the list. |
 
-## S07 · One number, one IF (2:56.0 – 3:08.0)
-
-| Start | End | Seconds | Line |
-|---|---|---|---|
-| 2:56.7 | 3:02.2 | 5.5 | Now a script adds the hours left on the running lot, plus the lots already waiting at the tester. |
-| 3:03.0 | 3:06.3 | 3.4 | If the total is under a threshold, withdraw the next lot. |
-
-## S08 · Finding the number (3:08.0 – 3:53.7)
+## S06 · Can the EWB stand alone? (2:53.0 – 3:19.0)
 
 | Start | End | Seconds | Line |
 |---|---|---|---|
-| 3:08.8 | 3:15.7 | 6.9 | Which threshold? Over six days we saved the EWB, and the 75 lots MH really took. |
-| 3:16.4 | 3:22.0 | 5.5 | MH's own rule, 18 hours, listed only 46 of them and missed 29. |
-| 3:22.7 | 3:26.3 | 3.6 | So we tried five windows, from 19 to 27 hours. |
-| 3:27.1 | 3:33.3 | 6.2 | 24 hours was the best balance: 64 on the list, 11 missed, 34 extra. |
-| 3:34.9 | 3:40.5 | 5.6 | Then a blind test, never shown to MH: the list had 82 percent of the lots they took. |
-| 3:41.3 | 3:47.8 | 6.5 | Later we ran the backtest once more, on all the data up to that day. It gave 24 and a half hours. |
-| 3:48.6 | 3:52.9 | 4.3 | Blind again on seven new days, it held: 68 of 80 lots. |
+| 2:53.7 | 3:00.7 | 6.9 | The waste is the cross-check: MH compare the EWB with Statusphere, Camstar and IGS. |
+| 3:01.4 | 3:06.2 | 4.8 | Our hypothesis: the hours on the EWB can be trusted on their own. |
+| 3:06.9 | 3:12.5 | 5.5 | So we checked it more than 1,500 times, against the real end of each lot in Statusphere. |
+| 3:13.3 | 3:17.8 | 4.5 | 97 percent gave the same answer. So we trust the EWB. |
 
-## S09 · The product (3:53.7 – 4:18.1)
+## S09 · One button, a 24 h list (3:19.0 – 3:52.5)
 
 | Start | End | Seconds | Line |
 |---|---|---|---|
-| 3:54.4 | 4:01.8 | 7.3 | We take the hours on the EWB, apply our rule, and get the list: every lot to withdraw, most urgent first. |
-| 4:02.2 | 4:04.2 | 1.9 | MH tick each lot they withdraw. |
-| 4:04.7 | 4:10.2 | 5.5 | If they don't, they write why. And if they take a lot that is not on the list, they write why too. |
-| 4:10.7 | 4:17.4 | 6.8 | This green and red board is a prototype: the same list, inside the EWB that MH already know. |
+| 3:19.8 | 3:25.3 | 5.6 | Now a script adds the hours for every tester: the running lot, plus the lots already waiting. |
+| 3:26.5 | 3:32.4 | 5.9 | MH press one button, and get a 24-hour list from 7 a.m., in four bands. |
+| 3:33.5 | 3:42.3 | 8.8 | 7 a.m. to 1 p.m. is a must: withdraw now. The other three bands are optional: MH can withdraw early when they have time. |
+| 3:44.0 | 3:51.1 | 7.1 | On the board, only what matters now: green is running, red is withdraw now, grey has no number, so MH check it. |
 
-## S10 · What we measured (4:18.1 – 4:37.3)
-
-| Start | End | Seconds | Line |
-|---|---|---|---|
-| 4:18.8 | 4:25.7 | 6.8 | The results. The decision round went from more than 90 minutes to 20, the best case in the day round we timed. |
-| 4:26.4 | 4:33.6 | 7.2 | On seven new days, 85 percent of the lots MH took were on the list, against 56 for the old rule. |
-| 4:34.2 | 4:36.6 | 2.4 | The target is 90, so we keep tracking. |
-
-## S11 · Same team, more time (4:37.3 – 4:58.9)
+## S10 · What we measured (3:52.5 – 4:23.0)
 
 | Start | End | Seconds | Line |
 |---|---|---|---|
-| 4:38.0 | 4:40.9 | 2.8 | That gives back about 140 minutes a day. |
-| 4:41.5 | 4:47.7 | 6.2 | By our model, the same team could serve about 13 more testers: cost avoided, not a job cut. |
-| 4:48.3 | 4:53.6 | 5.3 | And the rule is now written down. Anyone gets the same list, and MH still decide. |
+| 3:53.2 | 4:00.1 | 6.8 | The results. The decision round went from more than 90 minutes to 20, the best case in the day round we timed. |
+| 4:01.0 | 4:06.7 | 5.7 | Then we scored the list against what MH really withdrew, over 26 days, band by band. |
+| 4:07.6 | 4:17.6 | 10.0 | 1 to 7 p.m. was the best, at 86 percent. 7 a.m. to 1 p.m. is small: the night shift takes the urgent lots first. |
+| 4:18.5 | 4:22.2 | 3.8 | And every lot that ran out before 1 a.m. was on the list. |
+
+## S11 · Same team, more time (4:23.0 – 4:49.5)
+
+| Start | End | Seconds | Line |
+|---|---|---|---|
+| 4:23.7 | 4:26.6 | 2.8 | That gives back about 140 minutes a day. |
+| 4:27.1 | 4:33.3 | 6.2 | By our model, the same team could serve about 13 more testers: cost avoided, not a job cut. |
+| 4:33.9 | 4:37.6 | 3.8 | One button, the same list for anyone, and MH still decide. |
+| 4:38.2 | 4:44.2 | 6.0 | Next: check the WIP every round, and shorten the 24-hour window, step by step. |

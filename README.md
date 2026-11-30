@@ -15,15 +15,18 @@ The player page has both versions (with narration, or music only) and scene butt
 | `film-voice.mp4`, `film-music.mp4` | Web copies that the player page uses (1080p, 34 MB each) |
 | [Latest release](../../releases/latest) | Full-quality files to download: `MH-WaferSort-5min-EN-voice.mp4` (English narration + backing track) and `MH-WaferSort-5min-EN-music.mp4` (backing track and sound effects only, the base for my own voice-over) |
 
-1920×1080, 24 fps, 4 min 58.9 s. English subtitles are burned into both versions.
+1920×1080, 24 fps, 4 min 49.5 s. English subtitles are burned into both versions.
 
 ## What the film says
 
 Every morning, Material Handlers (MH) must answer one question for more than 80 testers: *which tester should get its next lot of wafers?*
 By hand it took more than 90 minutes a round, because MH cross-check the planning board (EWB) with three other systems, tester by tester.
-The project first checked that the EWB can be trusted on its own (1,567 checks against the real lot end: 97% the same answer),
-then wrote the rule down (IF hours left ≤ 24.5 h → withdraw the next lot), turned it into one printed list, and brought the round
-we timed down to 20 minutes. On seven new days the list held 85% of the lots MH really took. MH still decide.
+That effort is one reason MH withdraw a whole day ahead: they do the round once and take a day's lots. The other is the Die Bank, which needs about 1.3–2 hours (estimate) to release a lot.
+The project first checked that the EWB can be trusted on its own (1,567 checks against the real lot end: 97% the same answer).
+Now a script adds the hours for every tester, and MH press one button to get a 24-hour list from 07:00 in four bands:
+07–13 is a must, the other three are optional (withdraw early when there is time). The round we timed went from 90+ to 20 minutes.
+Scored against what MH really withdrew over 26 days, the best band (13–19) held 86%, and all 1,318 lots that ran out before 01:00 were on the list.
+MH still decide. Next: check the WIP every round, and shorten the 24-hour window step by step (a plan).
 
 | Time | Scene |
 |---|---|
@@ -32,20 +35,19 @@ we timed down to 20 minutes. On seven new days the list held 85% of the lots MH 
 | 0:36 | One lot through MH (3D walk-through) |
 | 1:22 | Where a shift goes |
 | 1:46 | How MH decide today |
-| 2:30 | Can the EWB stand alone? (the cross-check, 1,567 checks) |
-| 2:56 | One number, one IF |
-| 3:08 | Finding the number (the old rule and five windows, in lots) |
-| 3:53 | The product: the list |
-| 4:18 | What we measured |
-| 4:37 | Same team, more time |
+| 2:30 | Why MH withdraw a day ahead |
+| 2:53 | Can the EWB stand alone? (the cross-check, 1,567 checks) |
+| 3:19 | One button, a 24 h list (four bands, the board) |
+| 3:52 | What we measured (band by band) |
+| 4:23 | Same team, more time |
 
 ## Frames
 
 | | |
 |---|---|
 | ![The plant](frame-1.jpg) | ![The cart trip](frame-2.jpg) |
-| ![Deciding, one tester](frame-3.jpg) | ![1,567 checks of the EWB](frame-4.jpg) |
-| ![Five windows, in lots](frame-5.jpg) | ![The list](frame-6.jpg) |
+| ![Why MH withdraw a day ahead](frame-3.jpg) | ![1,567 checks of the EWB](frame-4.jpg) |
+| ![One button, four bands](frame-5.jpg) | ![Scored band by band](frame-6.jpg) |
 
 ## In this repository
 

@@ -16,8 +16,7 @@ on screen that is not listed here, if a real tester or lot ID appears, or if any
 | MH push the cart themselves from the MH station; the time is one leg; the lots are a mix of FOUPs and canisters (revision note) | S03: MH C takes the cart parked at the desks, pushes it to the pass box, loads FOUPs and canisters, pushes it back |
 | Opening: a better, more detailed factory (revision note) | S01, 0–7 s: campus model built from public press photos of the plant; no claim about where Wafer Sort is inside it |
 | First tester slowly with real time, compare with Statusphere, decide, then the fast scroll (revision note) | S05 |
-| No "revise" at 24.5 h: "backtest once more on all the data of that day" (revision note) | S08 card 4 and its line |
-| No terminal: "the hours on the EWB + our rule = the list", then tick / write why / extra lot (revision note) | S09 |
+| No terminal: "the hours on the EWB + our rule = the list", then tick / write why / extra lot (revision note) | S09 (cut 4; S08 and this S09 were cut in cut 5) |
 | QA time is irrelevant | the QA step shows no time |
 | Ricmar and ink map: use the time-study minutes | S03 uses the deck's per-lot times (slide 5) |
 | "make it all English", "use my slide elements", "2D infographics" | English narration and text; 2D scenes follow the deck's layouts |
@@ -42,21 +41,19 @@ on screen that is not listed here, if a real tester or lot ID appears, or if any
 | `This tester: 43 h of work left` · `more than 18 h, so it runs past 01:00` · `WAIT` | S05 | the “+6” rule applied to that tester | deck 6 |
 | Clock `00:00 …` beside the first tester = real film seconds; then `fast-forward` to `90+ min` · `timed: one round, by hand`; counter `Tester 1…84 of 84` | S05 | the clock shows film time, not a per-tester measurement; 90+ min is the timed round | deck 2, 5, 25 |
 | `25 / 5`, `6.7` inside the EWB shot; `LOT-R`, `LOT-N`, `TESTER-A…F` | S05 S09 | real reference shot, names replaced | brief §8.1 |
+| `90+ min a round`: MH check `80+ testers in 4 systems`, with a rule in memory, so MH do it once and take a day ahead | S05B | reason 1 for withdrawing a day ahead; own timing, day round, Oct 2026 | deck 6 |
+| `1.3–2 h` (`estimate`) from the request until the lot is released from the Die Bank; `one release wait of 87+ min seen on 6 Aug`, so MH ask early | S05B | reason 2; an estimate, not a timed figure; spoken "about 1.3 to 2 hours" | deck 6, 26 |
 | The cross-check: `EWB` against `Statusphere`, `Camstar`, `IGS`, by eye, for `80+ testers, every round` | S06 | what MH do today; the waste the project leans | deck 6, 10, 20 |
 | `1,567 checks` · `88 lots · 2,055 wafers` · EWB hours left vs the real lot end (Statusphere) | S06 | the test of the hypothesis "the EWB can be trusted on its own"; spoken as "more than 1,500 times" | deck 13 |
 | `97% same answer · 1,524 of 1,567` · `43 different answer` · `1.03 median EWB ÷ real` (`1.00 = exact`) · the answer = does the lot end within 24 h | S06 | result of the test; 1,567 − 1,524 = 43 (35 listed late, 8 early) | deck 13, 59 |
-| `5.9 h + 7.9 h = 13.8 h`, `threshold = ?` | S07 | example from the prototype shot | brief §8.1 |
-| Flow: Paste the EWB → Add hours left → `≤ threshold?` → Withdraw the next lot / Wait → One list | S07 | the rule | deck 23 |
-| Table, six days 13–21 Oct, of the `75 lots` MH took: `18 h (+6)` MH's own rule `46` (61%) on the list, `29` missed, `25` extra · `19 h` `48` (64%), `27`, `21` · `21 h` `54` (72%), `21`, `28` · `23 h` `62` (83%), `13`, `33` · `24 h` `64` (85%), `11`, `34`, best balance · `27 h` `69` (92%), `6`, `41` | S08 table | scored in lots; extra = on the list but not taken that day, 6-day total (the deck gives it per day). Re-scored with the owner's own `rule.js` and answer keys on 30 Nov 2026: all six rows reproduce | deck 20, 22, 42; `ewb-history/HPW-check-log.md` |
-| `13 Oct · 75 lots · 6 days to 21 Oct` | S08 card 1 | data collected | deck 22 |
-| `15 Oct · 5 windows · 19 to 27 hours · 24 h · 64 of 75 on the list` | S08 card 2 | window chosen | deck 22, 42 |
-| `19 Oct – 10 Nov · 82% · 157 of 192 · old rule 54%` | S08 card 3 | blind test, 24 h | deck 22 |
-| `11 Nov · Backtest again · on all the data up to that day: 17 days, 224 lots · 24.5 h` | S08 card 4 | backtest repeated on all the data collected by then | deck 22, 23 |
-| `11 – 19 Nov · 85% · 68 of 80 · old rule 56%` | S08 card 5, S10 | blind test on 7 new days | deck 22, 29, 30 |
-| `Hours on the EWB` + `Our rule: IF hours left ≤ 24.5 h, withdraw the next lot` (`hours left = running lot + lots already at the tester`) → `The list` (16 rows, real output of 19 Nov, names replaced) | S09 | the script's own output page; column names shown in English | brief §16.2, deck 23 |
-| Marks on the list: `Withdrawn · tick the lot`, `Not withdrawn · write why`, `Extra lot taken · not on the list: write why` | S09 | how MH use the page | owner, revision note |
+| `One button: a 24-hour list, in four bands` · `running lot + lots already waiting = hours left` · `GENERATE 24 h LIST` | S09 | cut 5 product: the web board's one button; the hours come from the EWB | owner, 30 Nov; deck 19, 20 |
+| Bands `07:00–13:00 Must: withdraw now` · `13:00–19:00`, `19:00–01:00`, `01:00–07:00 Optional: early is fine` | S09 | the 24 h list from 07:00, in four clock bands; 07–13 is a must, the rest optional | owner, 30 Nov; deck 19 |
+| The list of `16 Nov, 08:21`: `TESTER-026 LOT-0131 0.0 h` · `TESTER-028 LOT-0154 8.6 h` · `TESTER-046 LOT-0212 10.1 h` · `TESTER-004 LOT-0015 10.5 h` · `TESTER-045 LOT-0202 14.1 h` · `TESTER-079 LOT-0282 19.0 h` · `TESTER-031 LOT-0164 20.3 h` · `TESTER-089 LOT-0321 22.0 h` (8 lots) | S09 | real output of the web for that EWB copy; tester and lot names replaced as on the deck | `web30/band/list24.png`, deck 19 |
+| Board legend `green = running` · `red = withdraw (07–13)` · `grey = no number: MH check` · `13–07 early: GENERATE`; red row `withdraw: runs out in 0.0 h` | S09 | the board before GENERATE (Thai legend shown in English); screenshot `assets/15-board-24h.png` | deck 20 |
+| `Lots on the list that MH really withdrew`: `07–13 57% · 12 of 21 (MUST)` · `13–19 86% · 69 of 80` · `19–01 78% · 80 of 103` · `01–07 66% · 76 of 116` | S10 | the list of each morning scored against MH's real withdrawals, same tester same day, `26 days, 13 Oct–24 Nov` | deck 21; `band/acc_band.json` |
+| `small band: the night shift takes the urgent lots first` | S10 | why 07–13 is small: of its 9 not taken, 4 were taken later, 2 had no rack location, 3 stayed in the rack | deck 21 notes |
+| `1,318 of 1,318` `run-outs before 01:00 were on the list` | S10 | every lot that ran out before 01:00 within the 1,567 EWB checks | deck 21 |
 | `target ≤ 72 min`, `−70 min a round back` | S10 | KPI of objective 3; 90 − 20 | deck 15, 25 |
-| `56% · 45 of 80`, `target 90%`, `5 points short` | S10 | same 7 days; target not yet met | deck 30 |
 | `140 min a day back`, `70 a round × 2 · night assumed` | S11 | estimate: night round taken as the day round | deck 25, 26 |
 | `÷ 62.9` · `= 2.2` · `× 5.8` · `≈ +13 more testers (estimate, from our model)` | S11 | model, whole Wafer Sort | deck 26 |
 | `≈ $7,200 a year, if the plant adds those testers (estimate)`, `Cost avoided, not a job cut` | S11 | cost avoided | deck 26, 27 |
@@ -70,6 +67,7 @@ on screen that is not listed here, if a real tester or lot ID appears, or if any
 - MOVE, yellow status, CHANGE LOG, automatic withdrawal in EDS, live links to EWB / Statusphere / Camstar / IGS.
 - Real lot IDs, tester names, product names, staff names, the student ID.
 - 27 h shadow rule, the 17-day backtest score (191 of 224), exact-lot 79%. A terminal or any code on screen.
+- Cut 5: the 24.5 h number, the window trials (18 h “+6”, 19–27 h), the blind tests (82%, 85% vs 56%) and the 90% target: the story is now one button and a 24 h list, scored band by band.
 
 ## Changes from the first (Thai) version
 
@@ -103,3 +101,19 @@ Words changed from the approved plan, to stay under 5:00 at the normal voice spe
 not spoken; the sentence "A longer window lists more lots, but adds extra ones" was dropped (the table shows it);
 S07's line "MH get one list, and still decide" was dropped (it is said in S11 and on the closing card); the subtitle
 speed limit is 20 letters a second (the narration itself runs at about 17).
+
+## Cut 5 (30 Nov 2026)
+
+- S07 (one number, one IF) and S08 (finding the number) are cut: 2:56–3:53 of cut 4.
+- S09 is the web's one button: a 24 h list from 07:00 in four bands (07–13 must, the rest optional); the board shows green, red and grey.
+- S10 right panel: the list scored band by band against MH's real withdrawals (26 days), plus 1,318 of 1,318 run-outs before 01:00.
+- S11: points are now `One button`, `MH still decide`, `Next: check the WIP each round, then shorten the 24 h window, step by step (plan)`; closing card `One button, a 24 h list.`
+
+## Cut 5b (30 Nov 2026, owner's note on the cut-5 brief)
+
+- New scene S05B "Why MH withdraw a day ahead", after "How MH decide today" (deck slide 6): making the list takes
+  90+ min a round, so MH do it once and take a day's lots; a lot takes about 1.3–2 h (estimate) to leave the Die Bank,
+  so MH ask early. The project takes on the first.
+- The Die Bank is not presented as a bottleneck: it left the ending. S11's third point and last line are now
+  "check the WIP every round, and shorten the 24-hour window, step by step" (a plan, deck slides 25–26).
+- Length 289.5 s. Scenes S01–S05 keep their script and timing.
