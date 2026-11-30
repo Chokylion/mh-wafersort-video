@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## Cut 6 (30 Nov 2026): 07–13 MUST 100%
+
+**Status:** the film in this repo (`film-*.mp4`, README, player page, release `v6`) is now **cut 6**, 4 min 58.4 s.
+
+| # | Change | Why |
+|---|---|---|
+| F1 | "What we measured" (3:55), right panel: **was the lot listed in time, band by band**. 07–13 MUST **100%** (795 of 795) · 13–19 **95%** (386 of 407) · 19–01 **70%** (81 of 116) · 01–07 **64%** (62 of 97). The old panel (lots MH really withdrew: 57 / 86 / 78 / 66%, and 1,318 of 1,318) is gone. | The score now answers "does a tester ever wait?", not "which lot did MH pick" |
+| F2 | The must rule is **under 8 hours left = 6 h band + 2 h for the Die Bank**; one new line in "One button" (3:17) and a note in the red column. | So the lot arrives before the tester runs out |
+| F3 | New narration for the results: 1,567 checks on 88 lots; 07–13 100%; 13–19 95%, the night bands 70 and 64; the further away, the less sure, so only 07–13 is a must. | Follows the new panel |
+
+Source of the numbers: `per-wafer-checks.csv` (1,567 checks, 88 lots, 19 testers), scored with `pwc5.js`. Everything else is cut 5b.
+
 ## Cut 5b (30 Nov 2026): cut 5 is live, with one more scene
 
 **Status:** the film in this repo (`film-*.mp4`, README, player page, release `v5`) is now **cut 5b**, 4 min 49.5 s.

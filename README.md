@@ -15,7 +15,7 @@ The player page has both versions (with narration, or music only) and scene butt
 | `film-voice.mp4`, `film-music.mp4` | Web copies that the player page uses (1080p, 34 MB each) |
 | [Latest release](../../releases/latest) | Full-quality files to download: `MH-WaferSort-5min-EN-voice.mp4` (English narration + backing track) and `MH-WaferSort-5min-EN-music.mp4` (backing track and sound effects only, the base for my own voice-over) |
 
-1920×1080, 24 fps, 4 min 49.5 s. English subtitles are burned into both versions.
+1920×1080, 24 fps, 4 min 58.4 s. English subtitles are burned into both versions.
 
 ## What the film says
 
@@ -25,7 +25,8 @@ That effort is one reason MH withdraw a whole day ahead: they do the round once 
 The project first checked that the EWB can be trusted on its own (1,567 checks against the real lot end: 97% the same answer).
 Now a script adds the hours for every tester, and MH press one button to get a 24-hour list from 07:00 in four bands:
 07–13 is a must, the other three are optional (withdraw early when there is time). The round we timed went from 90+ to 20 minutes.
-Scored against what MH really withdrew over 26 days, the best band (13–19) held 86%, and all 1,318 lots that ran out before 01:00 were on the list.
+The must band is "under 8 hours left": the 6-hour band plus 2 hours for the Die Bank. Checked against when each tester really ran out (1,567 checks, 88 lots),
+every tester that ran out between 07:00 and 13:00 was in the must band (795 of 795); the later bands were listed in time 95%, 70% and 64% of the time, which is why only 07–13 is a must.
 MH still decide. Next: check the WIP every round, and shorten the 24-hour window step by step (a plan).
 
 | Time | Scene |
@@ -36,10 +37,10 @@ MH still decide. Next: check the WIP every round, and shorten the 24-hour window
 | 1:22 | Where a shift goes |
 | 1:46 | How MH decide today |
 | 2:30 | Why MH withdraw a day ahead |
-| 2:53 | Can the EWB stand alone? (the cross-check, 1,567 checks) |
-| 3:19 | One button, a 24 h list (four bands, the board) |
-| 3:52 | What we measured (band by band) |
-| 4:23 | Same team, more time |
+| 2:52 | Can the EWB stand alone? (the cross-check, 1,567 checks) |
+| 3:17 | One button, a 24 h list (four bands, the must rule, the board) |
+| 3:55 | What we measured (was the lot listed in time, band by band) |
+| 4:32 | Same team, more time |
 
 ## Frames
 
@@ -47,7 +48,7 @@ MH still decide. Next: check the WIP every round, and shorten the 24-hour window
 |---|---|
 | ![The plant](frame-1.jpg) | ![The cart trip](frame-2.jpg) |
 | ![Why MH withdraw a day ahead](frame-3.jpg) | ![1,567 checks of the EWB](frame-4.jpg) |
-| ![One button, four bands](frame-5.jpg) | ![Scored band by band](frame-6.jpg) |
+| ![One button, four bands](frame-5.jpg) | ![Listed in time, band by band](frame-6.jpg) |
 
 ## In this repository
 

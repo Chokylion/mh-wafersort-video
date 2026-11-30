@@ -50,9 +50,9 @@ on screen that is not listed here, if a real tester or lot ID appears, or if any
 | Bands `07:00–13:00 Must: withdraw now` · `13:00–19:00`, `19:00–01:00`, `01:00–07:00 Optional: early is fine` | S09 | the 24 h list from 07:00, in four clock bands; 07–13 is a must, the rest optional | owner, 30 Nov; deck 19 |
 | The list of `16 Nov, 08:21`: `TESTER-026 LOT-0131 0.0 h` · `TESTER-028 LOT-0154 8.6 h` · `TESTER-046 LOT-0212 10.1 h` · `TESTER-004 LOT-0015 10.5 h` · `TESTER-045 LOT-0202 14.1 h` · `TESTER-079 LOT-0282 19.0 h` · `TESTER-031 LOT-0164 20.3 h` · `TESTER-089 LOT-0321 22.0 h` (8 lots) | S09 | real output of the web for that EWB copy; tester and lot names replaced as on the deck | `web30/band/list24.png`, deck 19 |
 | Board legend `green = running` · `red = withdraw (07–13)` · `grey = no number: MH check` · `13–07 early: GENERATE`; red row `withdraw: runs out in 0.0 h` | S09 | the board before GENERATE (Thai legend shown in English); screenshot `assets/15-board-24h.png` | deck 20 |
-| `Lots on the list that MH really withdrew`: `07–13 57% · 12 of 21 (MUST)` · `13–19 86% · 69 of 80` · `19–01 78% · 80 of 103` · `01–07 66% · 76 of 116` | S10 | the list of each morning scored against MH's real withdrawals, same tester same day, `26 days, 13 Oct–24 Nov` | deck 21; `band/acc_band.json` |
-| `small band: the night shift takes the urgent lots first` | S10 | why 07–13 is small: of its 9 not taken, 4 were taken later, 2 had no rack location, 3 stayed in the rack | deck 21 notes |
-| `1,318 of 1,318` `run-outs before 01:00 were on the list` | S10 | every lot that ran out before 01:00 within the 1,567 EWB checks | deck 21 |
+| `Tester ran out in this band: was its lot listed in time?` `07–13 MUST 100% · 795 of 795` · `13–19 OPTIONAL 95% · 386 of 407` · `19–01 OPTIONAL 70% · 81 of 116` · `01–07 OPTIONAL 64% · 62 of 97` | S10 | cut 6: each of the 1,567 EWB checks is treated as a 07:00 moment; the real run-out gives the band, and the lot counts as listed in time if the EWB hours put it in that band or an earlier one (MUST = EWB hours left < 8). Re-run on 30 Nov 2026 with the owner's `video-cut6/pwc5.js` on `ewb-history/realtime/per-wafer-checks.csv`: all four rows reproduce | owner's cut-6 brief; deck 21 |
+| `In time = listed in that band or an earlier one.` · `Further away = less sure, so only 07–13 is a must.` · `1,567 EWB checks · 88 lots · 19 testers · Oct–Nov` | S10 | how the panel is read; the data behind it | owner's cut-6 brief |
+| `MUST = hours left < 8` · `6 h band + 2 h for the Die Bank` | S09 | cut 6: the must band is the 6-hour band plus 2 hours for the Die Bank, so the lot arrives before the tester runs out (the Die Bank time is the 1.3–2 h estimate of S05B) | owner's cut-6 brief; deck 6 |
 | `target ≤ 72 min`, `−70 min a round back` | S10 | KPI of objective 3; 90 − 20 | deck 15, 25 |
 | `140 min a day back`, `70 a round × 2 · night assumed` | S11 | estimate: night round taken as the day round | deck 25, 26 |
 | `÷ 62.9` · `= 2.2` · `× 5.8` · `≈ +13 more testers (estimate, from our model)` | S11 | model, whole Wafer Sort | deck 26 |
@@ -117,3 +117,15 @@ speed limit is 20 letters a second (the narration itself runs at about 17).
 - The Die Bank is not presented as a bottleneck: it left the ending. S11's third point and last line are now
   "check the WIP every round, and shorten the 24-hour window, step by step" (a plan, deck slides 25–26).
 - Length 289.5 s. Scenes S01–S05 keep their script and timing.
+
+## Cut 6 (30 Nov 2026, owner's brief video-cut6/CLIP-EDITS.md)
+
+- S10 right panel: no longer "lots on the list that MH really withdrew" (57 / 86 / 78 / 66%). It now asks, for every tester
+  that ran out in a band, whether its lot was on the list in time: 07–13 MUST 100% (795 of 795), 13–19 95% (386 of 407),
+  19–01 70% (81 of 116), 01–07 64% (62 of 97). The further away, the less sure, which is why only 07–13 is a must.
+- "1,318 of 1,318 run-outs before 01:00" is no longer on screen (it is still true: 1,318 of the 1,567 checks ran out
+  within 18 h and all had EWB hours under 24).
+- S10 narration: the three cut-5 lines are replaced by the four lines of the brief.
+- S09: one more line, "The must band adds two hours for the Die Bank, so the lot arrives before the tester runs out",
+  with a note in the must column: MUST = hours left < 8 (6 h band + 2 h for the Die Bank).
+- Kept from cut 5b: scene S05B (why MH withdraw a day ahead) and the ending without the Die Bank. Length 298.4 s.

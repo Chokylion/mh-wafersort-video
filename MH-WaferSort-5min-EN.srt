@@ -171,157 +171,177 @@ Now do that for more than 80 testers:
 more than 90 minutes, every round.
 
 44
-00:02:30,684 --> 00:02:34,264
+00:02:30,664 --> 00:02:34,244
 Why do MH withdraw a whole day ahead? Two reasons.
 
 45
-00:02:34,839 --> 00:02:37,574
+00:02:34,519 --> 00:02:37,254
 Making the list takes more than 90 minutes,
 
 46
-00:02:37,654 --> 00:02:41,248
+00:02:37,334 --> 00:02:40,928
 so MH do it once, and take a day's lots in one round.
 
 47
-00:02:41,822 --> 00:02:46,087
+00:02:41,202 --> 00:02:45,467
 And a lot takes about 1.3 to 2 hours to leave the Die Bank,
 
 48
-00:02:46,167 --> 00:02:47,770
+00:02:45,547 --> 00:02:47,150
 so MH ask early.
 
 49
-00:02:48,345 --> 00:02:51,673
+00:02:47,425 --> 00:02:50,753
 This project takes on the first one: making the list.
 
 50
-00:02:53,669 --> 00:02:56,034
+00:02:52,661 --> 00:02:55,026
 The waste is the cross-check:
 
 51
-00:02:56,114 --> 00:03:00,995
+00:02:55,106 --> 00:02:59,987
 MH compare the EWB with Statusphere, Camstar and IGS.
 
 52
-00:03:01,333 --> 00:03:03,738
+00:03:00,205 --> 00:03:02,610
 Our hypothesis: the hours on the EWB
 
 53
-00:03:03,818 --> 00:03:06,554
+00:03:02,690 --> 00:03:05,426
 can be trusted on their own.
 
 54
-00:03:06,892 --> 00:03:09,407
+00:03:05,644 --> 00:03:08,159
 So we checked it more than 1,500 times,
 
 55
-00:03:09,487 --> 00:03:12,849
+00:03:08,239 --> 00:03:11,601
 against the real end of each lot in Statusphere.
 
 56
-00:03:13,187 --> 00:03:16,487
+00:03:11,819 --> 00:03:15,119
 97 percent gave the same answer.
 
 57
-00:03:16,567 --> 00:03:18,135
+00:03:15,199 --> 00:03:16,767
 So we trust the EWB.
 
 58
-00:03:19,694 --> 00:03:22,504
+00:03:18,270 --> 00:03:21,080
 Now a script adds the hours for every tester:
 
 59
-00:03:22,584 --> 00:03:25,694
+00:03:21,160 --> 00:03:24,270
 the running lot, plus the lots already waiting.
 
 60
-00:03:26,408 --> 00:03:27,963
+00:03:24,514 --> 00:03:26,069
 MH press one button,
 
 61
-00:03:28,043 --> 00:03:32,753
+00:03:26,149 --> 00:03:30,859
 and get a 24-hour list from 7 a.m., in four bands.
 
 62
-00:03:33,467 --> 00:03:36,657
+00:03:31,103 --> 00:03:34,293
 7 a.m. to 1 p.m. is a must: withdraw now.
 
 63
-00:03:36,737 --> 00:03:38,972
+00:03:34,373 --> 00:03:36,608
 The other three bands are optional:
 
 64
-00:03:39,052 --> 00:03:42,641
+00:03:36,688 --> 00:03:40,277
 MH can withdraw early when they have time.
 
 65
-00:03:43,955 --> 00:03:46,030
-On the board, only what matters now:
+00:03:41,121 --> 00:03:43,876
+The must band adds two hours for the Die Bank,
 
 66
-00:03:46,110 --> 00:03:48,560
-green is running, red is withdraw now,
+00:03:43,956 --> 00:03:46,907
+so the lot arrives before the tester runs out.
 
 67
-00:03:48,640 --> 00:03:51,435
-grey has no number, so MH check it.
+00:03:47,151 --> 00:03:49,226
+On the board, only what matters now:
 
 68
-00:03:53,179 --> 00:03:57,594
-The results. The decision round went from more than 90 minutes
+00:03:49,306 --> 00:03:51,756
+green is running, red is withdraw now,
 
 69
-00:03:57,674 --> 00:04:00,437
-to 20, the best case in the day round we timed.
+00:03:51,836 --> 00:03:54,631
+grey has no number, so MH check it.
 
 70
-00:04:00,931 --> 00:04:04,016
-Then we scored the list against what MH really withdrew,
+00:03:56,268 --> 00:04:00,683
+The results. The decision round went from more than 90 minutes
 
 71
-00:04:04,096 --> 00:04:07,055
-over 26 days, band by band.
+00:04:00,763 --> 00:04:03,526
+to 20, the best case in the day round we timed.
 
 72
-00:04:07,549 --> 00:04:11,289
-1 to 7 p.m. was the best, at 86 percent.
+00:04:03,748 --> 00:04:05,368
+Then we checked the list against
 
 73
-00:04:11,369 --> 00:04:14,094
-7 a.m. to 1 p.m. is small:
+00:04:05,448 --> 00:04:11,684
+when each tester really ran out: 1,567 checks, 88 lots.
 
 74
-00:04:14,174 --> 00:04:17,939
-the night shift takes the urgent lots first.
+00:04:11,906 --> 00:04:16,101
+Every tester that ran out from 7 a.m. to 1 p.m.
 
 75
-00:04:18,433 --> 00:04:22,594
-And every lot that ran out before 1 a.m. was on the list.
+00:04:16,181 --> 00:04:18,901
+was in the must band: 100 percent.
 
 76
-00:04:23,656 --> 00:04:26,909
-That gives back about 140 minutes a day.
+00:04:19,122 --> 00:04:21,732
+1 to 7 p.m. was 95 percent;
 
 77
-00:04:27,063 --> 00:04:30,808
-By our model, the same team could serve about 13 more testers:
+00:04:21,812 --> 00:04:25,215
+the night bands were 70 and 64.
 
 78
-00:04:30,888 --> 00:04:33,652
-cost avoided, not a job cut.
+00:04:25,437 --> 00:04:27,352
+The further away, the less sure.
 
 79
-00:04:33,807 --> 00:04:35,892
-One button, the same list for anyone,
+00:04:27,432 --> 00:04:29,957
+That is why only 7 to 1 is a must,
 
 80
-00:04:35,972 --> 00:04:37,977
-and MH still decide.
+00:04:30,037 --> 00:04:31,839
+and the rest is optional.
 
 81
-00:04:38,131 --> 00:04:40,846
-Next: check the WIP every round,
+00:04:32,850 --> 00:04:36,087
+That gives back about 140 minutes a day.
 
 82
-00:04:40,926 --> 00:04:44,585
+00:04:36,167 --> 00:04:39,912
+By our model, the same team could serve about 13 more testers:
+
+83
+00:04:39,992 --> 00:04:42,741
+cost avoided, not a job cut.
+
+84
+00:04:42,821 --> 00:04:44,906
+One button, the same list for anyone,
+
+85
+00:04:44,986 --> 00:04:46,975
+and MH still decide.
+
+86
+00:04:47,055 --> 00:04:49,770
+Next: check the WIP every round,
+
+87
+00:04:49,850 --> 00:04:53,509
 and shorten the 24-hour window, step by step.

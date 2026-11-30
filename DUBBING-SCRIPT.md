@@ -1,6 +1,6 @@
 # Dubbing script (English)
 
-Film length 289.50 s. Record over `MH-WaferSort-5min-EN-music.mp4` (music and sound effects only).
+Film length 298.40 s. Record over `MH-WaferSort-5min-EN-music.mp4` (music and sound effects only).
 Each line should start at "Start" and be finished by "End"; the picture is timed to these moments.
 The "seconds" column is how long the placeholder voice takes, so you know how fast to read.
 
@@ -55,47 +55,49 @@ The "seconds" column is how long the placeholder voice takes, so you know how fa
 | 2:18.5 | 2:22.9 | 4.4 | This tester has more than 18 hours of work left, so its next lot waits. |
 | 2:23.9 | 2:28.2 | 4.3 | Now do that for more than 80 testers: more than 90 minutes, every round. |
 
-## S05B · Why MH withdraw a day ahead (2:30.0 – 2:53.0)
+## S05B · Why MH withdraw a day ahead (2:30.0 – 2:52.0)
 
 | Start | End | Seconds | Line |
 |---|---|---|---|
 | 2:30.7 | 2:33.9 | 3.2 | Why do MH withdraw a whole day ahead? Two reasons. |
-| 2:34.9 | 2:40.9 | 6.0 | Making the list takes more than 90 minutes, so MH do it once, and take a day's lots in one round. |
-| 2:41.9 | 2:47.4 | 5.5 | And a lot takes about 1.3 to 2 hours to leave the Die Bank, so MH ask early. |
-| 2:48.4 | 2:51.3 | 2.9 | This project takes on the first one: making the list. |
+| 2:34.6 | 2:40.6 | 6.0 | Making the list takes more than 90 minutes, so MH do it once, and take a day's lots in one round. |
+| 2:41.3 | 2:46.8 | 5.5 | And a lot takes about 1.3 to 2 hours to leave the Die Bank, so MH ask early. |
+| 2:47.5 | 2:50.4 | 2.9 | This project takes on the first one: making the list. |
 
-## S06 · Can the EWB stand alone? (2:53.0 – 3:19.0)
-
-| Start | End | Seconds | Line |
-|---|---|---|---|
-| 2:53.7 | 3:00.7 | 6.9 | The waste is the cross-check: MH compare the EWB with Statusphere, Camstar and IGS. |
-| 3:01.4 | 3:06.2 | 4.8 | Our hypothesis: the hours on the EWB can be trusted on their own. |
-| 3:06.9 | 3:12.5 | 5.5 | So we checked it more than 1,500 times, against the real end of each lot in Statusphere. |
-| 3:13.3 | 3:17.8 | 4.5 | 97 percent gave the same answer. So we trust the EWB. |
-
-## S09 · One button, a 24 h list (3:19.0 – 3:52.5)
+## S06 · Can the EWB stand alone? (2:52.0 – 3:17.6)
 
 | Start | End | Seconds | Line |
 |---|---|---|---|
-| 3:19.8 | 3:25.3 | 5.6 | Now a script adds the hours for every tester: the running lot, plus the lots already waiting. |
-| 3:26.5 | 3:32.4 | 5.9 | MH press one button, and get a 24-hour list from 7 a.m., in four bands. |
-| 3:33.5 | 3:42.3 | 8.8 | 7 a.m. to 1 p.m. is a must: withdraw now. The other three bands are optional: MH can withdraw early when they have time. |
-| 3:44.0 | 3:51.1 | 7.1 | On the board, only what matters now: green is running, red is withdraw now, grey has no number, so MH check it. |
+| 2:52.7 | 2:59.6 | 6.9 | The waste is the cross-check: MH compare the EWB with Statusphere, Camstar and IGS. |
+| 3:00.3 | 3:05.1 | 4.8 | Our hypothesis: the hours on the EWB can be trusted on their own. |
+| 3:05.7 | 3:11.3 | 5.5 | So we checked it more than 1,500 times, against the real end of each lot in Statusphere. |
+| 3:11.9 | 3:16.4 | 4.5 | 97 percent gave the same answer. So we trust the EWB. |
 
-## S10 · What we measured (3:52.5 – 4:23.0)
-
-| Start | End | Seconds | Line |
-|---|---|---|---|
-| 3:53.2 | 4:00.1 | 6.8 | The results. The decision round went from more than 90 minutes to 20, the best case in the day round we timed. |
-| 4:01.0 | 4:06.7 | 5.7 | Then we scored the list against what MH really withdrew, over 26 days, band by band. |
-| 4:07.6 | 4:17.6 | 10.0 | 1 to 7 p.m. was the best, at 86 percent. 7 a.m. to 1 p.m. is small: the night shift takes the urgent lots first. |
-| 4:18.5 | 4:22.2 | 3.8 | And every lot that ran out before 1 a.m. was on the list. |
-
-## S11 · Same team, more time (4:23.0 – 4:49.5)
+## S09 · One button, a 24 h list (3:17.6 – 3:55.6)
 
 | Start | End | Seconds | Line |
 |---|---|---|---|
-| 4:23.7 | 4:26.6 | 2.8 | That gives back about 140 minutes a day. |
-| 4:27.1 | 4:33.3 | 6.2 | By our model, the same team could serve about 13 more testers: cost avoided, not a job cut. |
-| 4:33.9 | 4:37.6 | 3.8 | One button, the same list for anyone, and MH still decide. |
-| 4:38.2 | 4:44.2 | 6.0 | Next: check the WIP every round, and shorten the 24-hour window, step by step. |
+| 3:18.3 | 3:23.9 | 5.6 | Now a script adds the hours for every tester: the running lot, plus the lots already waiting. |
+| 3:24.6 | 3:30.5 | 5.9 | MH press one button, and get a 24-hour list from 7 a.m., in four bands. |
+| 3:31.2 | 3:39.9 | 8.8 | 7 a.m. to 1 p.m. is a must: withdraw now. The other three bands are optional: MH can withdraw early when they have time. |
+| 3:41.2 | 3:46.6 | 5.4 | The must band adds two hours for the Die Bank, so the lot arrives before the tester runs out. |
+| 3:47.2 | 3:54.3 | 7.1 | On the board, only what matters now: green is running, red is withdraw now, grey has no number, so MH check it. |
+
+## S10 · What we measured (3:55.6 – 4:32.2)
+
+| Start | End | Seconds | Line |
+|---|---|---|---|
+| 3:56.3 | 4:03.2 | 6.8 | The results. The decision round went from more than 90 minutes to 20, the best case in the day round we timed. |
+| 4:03.8 | 4:11.3 | 7.5 | Then we checked the list against when each tester really ran out: 1,567 checks, 88 lots. |
+| 4:12.0 | 4:18.6 | 6.6 | Every tester that ran out from 7 a.m. to 1 p.m. was in the must band: 100 percent. |
+| 4:19.2 | 4:24.9 | 5.7 | 1 to 7 p.m. was 95 percent; the night bands were 70 and 64. |
+| 4:25.5 | 4:31.5 | 6.0 | The further away, the less sure. That is why only 7 to 1 is a must, and the rest is optional. |
+
+## S11 · Same team, more time (4:32.2 – 4:58.4)
+
+| Start | End | Seconds | Line |
+|---|---|---|---|
+| 4:32.9 | 4:35.8 | 2.8 | That gives back about 140 minutes a day. |
+| 4:36.2 | 4:42.4 | 6.2 | By our model, the same team could serve about 13 more testers: cost avoided, not a job cut. |
+| 4:42.9 | 4:46.6 | 3.8 | One button, the same list for anyone, and MH still decide. |
+| 4:47.1 | 4:53.2 | 6.0 | Next: check the WIP every round, and shorten the 24-hour window, step by step. |
